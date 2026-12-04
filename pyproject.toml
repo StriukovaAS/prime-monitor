@@ -21,6 +21,10 @@ dev = [
     "requests-mock>=1.12.1",
 ]
 
+[project.scripts]
+prime-report = "prime.report:main"
+prime-compare = "prime.benchmark:main"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
